@@ -46,7 +46,7 @@ web_modules/
 
 # TypeScript cache
 *.tsbuildinfo
-.kiro/
+# .kiro/ removido: a Spec do Kiro (.kiro/specs/) faz parte da entrega da prova
 
 # Optional npm cache directory
 .npm
@@ -164,3 +164,10 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Terraform: cache do provider/módulos e planos salvos (o .terraform.lock.hcl entra no Git)
+.terraform/
+*.tfplan
+tfplan
+plan.txt
+crash.log

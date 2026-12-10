@@ -1,0 +1,2 @@
+# Scripts shell rodam no Linux da EC2: sempre com fim de linha LF
+*.sh text eol=lf
