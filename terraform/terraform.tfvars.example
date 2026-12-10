@@ -1,0 +1,8 @@
+# Copie para terraform.tfvars (ignorado pelo Git) e preencha.
+ssh_allowed_cidr      = "203.0.113.10/32" # seu IP público com /32
+db_password           = "troque-por-uma-senha-forte"
+moodle_admin_password = "Troque-Esta-1!"
+
+# Opcionais
+# key_name    = "vockey"
+# repo_branch = "main"
