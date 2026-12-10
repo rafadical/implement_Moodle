@@ -10,19 +10,18 @@ on:
       - main
     paths:
       - "terraform/**"
+      - ".github/workflows/terraform-validate.yml"
   pull_request:
     branches:
       - main
     paths:
       - "terraform/**"
+      - ".github/workflows/terraform-validate.yml"
 
 jobs:
   terraform-validate:
     name: Validate Terraform
     runs-on: ubuntu-latest
-    # Só executa se o arquivo terraform/versions.tf existir, pois os alunos
-    # precisam criar o diretório terraform/ como parte do desafio.
-    if: ${{ hashFiles('terraform/versions.tf') != '' }}
 
     steps:
       # Faz o checkout do repositório para que o runner tenha acesso ao código
